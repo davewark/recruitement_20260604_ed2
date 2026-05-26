@@ -1,7 +1,31 @@
-# GitHub Codespaces ♥️ Ruby on Rails
+# Sumdog recruitment - Pair programming exercise
 
-Welcome to your shiny new Codespace running Rails! We've got everything fired up and running for you to explore Rails.
+We have started work on a simple quiz app, where users answer multiple choice
+questions on multiplication. The current version of the code includes question
+display and naive logic for choosing the next question. The goal today is to
+extend this by adding reporting and adaptivity. 
 
-You've got a blank canvas to work on from a git perspective as well. There's a single initial commit with what you're seeing right now - where you go from here is up to you!
+## Reporting
 
-Everything you do here is contained within this one codespace. There is no repository on GitHub yet. If and when you’re ready you can click "Publish Branch" and we’ll create your repository and push up your project. If you were just exploring then and have no further need for this code then you can simply delete your codespace and it's gone forever.
+Every 10 questions, the user should be taken to a results page which shows the
+questions they have answered, corrections for any they got wrong and their
+accuracy for this period. Clicking “Continue” takes them back to answering
+questions.
+
+![wireframe](./public/wireframe.png)
+
+## Adaptivity 
+
+After 10 questions, the level of questions the user is being asked should be
+re-evaluated. If their accuracy has been above 70% they should move up, if their
+accuracy has been below 30% they should move down. Otherwise they stay at the
+same level. There are 5 levels, 1 - 5. Each user will be created with their
+initial level set to level 2.  
+
+## Data
+
+The data model is detailed below, and ActiveRecord models have already been
+created with required relationships to represent this in Rails. Question, answer
+and level data has been seeded.  
+
+![schema diagram](./public/schema.png)

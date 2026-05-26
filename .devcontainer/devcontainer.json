@@ -3,21 +3,18 @@
   "hostRequirements": {
     "cpus": 4
   },
-  "waitFor": "onCreateCommand",
-  "updateContentCommand": "bundle install",
-  "postCreateCommand": "",
-  "postAttachCommand": {
-    "server": "rails server"
-  },
+  "updateContentCommand": "bundle install && rails db:prepare && rails db:seed",
   "customizations": {
     "codespaces": {
       "openFiles": [
-        "app/views/hello/index.html.erb"
+        "app/controllers/api/questions_controller.rb",
+        "app/javascript/question_frontend.js"
       ]
     },
     "vscode": {
       "extensions": [
-        "Shopify.ruby-lsp"
+        "Shopify.ruby-lsp",
+        "ms-vsliveshare.vsliveshare"
       ]
     }
   },
@@ -27,5 +24,5 @@
       "onAutoForward": "openPreview"
     }
   },
-  "forwardPorts": [3000]
+  "forwardPorts": [3000],
 }

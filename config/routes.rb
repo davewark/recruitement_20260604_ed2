@@ -1,3 +1,7 @@
 Rails.application.routes.draw do
-  root "hello#index"
+  root "quiz#show"
+
+  resource :quiz, controller: "quiz", only: [:show] do
+    post :answer
+  end
 end

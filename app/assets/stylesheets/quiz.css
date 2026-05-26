@@ -1,0 +1,48 @@
+body {
+  background-color: #ccc;
+}
+
+.quiz {
+  text-align: center;
+  font-family: sans-serif;
+}
+
+#question-container {
+  height: 200px;
+}
+
+.answers {
+  display: flex;
+  justify-content: center;
+}
+
+.answer {
+  width: 25%;  
+  padding: 20px;
+  background-color: #0476b4;
+  border: 3px white solid;
+  color: white;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.answer:hover {
+  background-color: #3790c0;
+}
+
+.loading {
+  background-color: white;
+  padding: 40px;
+  font-size: 20px;
+}
+
+.question {
+  background-color: white;
+  padding: 40px;
+  font-size: 20px;
+}
+
+#next-question-button {
+  font-size: 16px;
+  padding: 10px;
+}

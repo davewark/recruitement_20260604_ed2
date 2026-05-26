@@ -1,0 +1,10 @@
+<div class="quiz">
+  <div id="question-container">
+    <div class="question"><%= @question.body %></div>
+      <%= form_with(url: answer_quiz_path, method: :post, class: "answers") do |f| %>
+        <% @answers.each do |answer| %>
+          <%= f.button(answer.body, type: 'submit', name: 'answer_id', value: answer.id, class: 'answer') %>
+        <% end %>
+      <% end %>
+  </div>
+</div>
